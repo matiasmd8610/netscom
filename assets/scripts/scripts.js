@@ -102,19 +102,19 @@ async function getClientsJson() {
             img.alt = item.name;
             i++;
             if (i < 54) {
-              img.src = "assets/images/clientes/" +  item.src;
+              img.src = "/assets/images/clientes/" +  item.src;
               document.getElementById("imagenes").appendChild(img);
             }
             else if (i >= 54 && i < 108) {
-              img.src = "assets/images/clientes/" + item.src;
+              img.src = "/assets/images/clientes/" + item.src;
               document.getElementById("imagenes2").appendChild(img);
             }
             else if (i >= 108 && i < 162) {
-              img.src = "assets/images/clientes/" + item.src;
+              img.src = "/assets/images/clientes/" + item.src;
               document.getElementById("imagenes3").appendChild(img);
             }
             else {
-              img.src = "assets/images/clientes/" + item.src;
+              img.src = "/assets/images/clientes/" + item.src;
               document.getElementById("imagenes4").appendChild(img);
             }
           }  
